@@ -41,13 +41,6 @@ Versão final do dashboard interativo publicado no Power BI, reunindo de forma c
 -   O painel deve exibir a relação histórica entre a evolução da frota de veículos pesados e a ocorrência de sinistros fatais.
 -   As medidas DAX e as bases tratadas devem estar consistentes, sem valores nulos ou divergências entre páginas e filtros.
   ---
-
-## 📈 Métricas de Avaliação
-| Backlog de Produto | Backlog de Sprint | Alocação de Tarefas | Documentação no GitHub | Apresentação (Review) | Conformidade Técnica | Total |
-|--------------------|------------------|----------------------|-------------------------|------------------------|-----------------------|-------|
-|                   |                 |                      |                         |                        |                       |       |
-|                   |                 |                      |                         |                        |                       |       |  
-
 ---
 
 ## 📂 Anexos / Evidências
