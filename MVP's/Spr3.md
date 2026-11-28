@@ -64,7 +64,7 @@ Desenvolver um dashboard interativo com dados agregados de segurança viária, f
 - [Código do Colab]()
 - [Apresentação Sprint 3](https://canva.link/96n6zsbk56ynvfu)
 - [Dashboard Power BI](https://app.powerbi.com/view?r=eyJrIjoiNDZhZjhkNzMtMjQ0NC00YWIyLWJlMTYtYWQ4MGI3Mzk5ZjljIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9)
-- [Relatório Sprint 3]()
+- [Relatório Sprint 3](https://docs.google.com/document/d/1F1sOGeh-ildesqnRO3HD10PmAp9O2gXlRzrjGzWjOjw/edit?usp=sharing)
 - [Vídeo Sprint Final](https://youtu.be/pUJQW9Scq5o)
 
 
