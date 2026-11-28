@@ -6,10 +6,10 @@ Desenvolver um dashboard interativo com dados agregados de segurança viária, f
 ---
 
 ## 📝 Descrição da Solução  
-- 
-- 
-- 
- 
+- Consolidação da versão final do dashboard interativo no Power BI, integrando os indicadores de sinistralidade viária com foco em veículos pesados:
+
+*Visão Geral e Centralização dos Indicadores:* painel interativo com os principais indicadores de segurança viária, filtros dinâmicos (UF, período, tipo de veículo e características do sinistro) e navegação entre páginas.
+*Comparativo Estadual vs. Média Nacional:* análise comparativa dos indicadores estaduais em relação à média nacional (mortalidade por 100 mil habitantes e sinistros por 10 mil veículos), destacando estados acima e abaixo do cenário nacional
 
 ---
 
@@ -29,21 +29,18 @@ Desenvolver um dashboard interativo com dados agregados de segurança viária, f
 
 ---
 
-## 📅 Sprint(s) Relacionadas
-|Sprint|            O que foi entregue                                                                                                                                                                                                                       |
-|----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|3   |  
-
+## 📅 Sprint(s) Relacionadas - O que foi entregue
+Versão final do dashboard interativo publicado no Power BI, reunindo de forma centralizada os indicadores de segurança viária, a comparação dos indicadores estaduais com a média nacional, a análise da relação entre o crescimento da frota de veículos pesados e os sinistros fatais e o mapeamento dos pontos de parada e descanso, acompanhados de relatório final, apresentação e vídeo demonstrativo.
                                                           
 
 ---
 
 ## 📊 Critérios de Aceitação
--   
--   
-- 
-
----
+-   O dashboard no Power BI deve centralizar os principais indicadores de segurança viária com filtros interativos funcionais e navegação intuitiva.
+-   Os gráficos e cartões devem permitir comparar claramente cada estado (UF) com a média nacional nos indicadores calculados.
+-   O painel deve exibir a relação histórica entre a evolução da frota de veículos pesados e a ocorrência de sinistros fatais.
+-   As medidas DAX e as bases tratadas devem estar consistentes, sem valores nulos ou divergências entre páginas e filtros.
+  ---
 
 ## 📈 Métricas de Avaliação
 | Backlog de Produto | Backlog de Sprint | Alocação de Tarefas | Documentação no GitHub | Apresentação (Review) | Conformidade Técnica | Total |
