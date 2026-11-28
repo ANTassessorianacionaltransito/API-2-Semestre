@@ -29,8 +29,10 @@ Desenvolver um dashboard interativo com dados agregados de segurança viária, f
 
 ---
 
-## 📅 Sprint(s) Relacionadas - O que foi entregue
-Versão final do dashboard interativo publicado no Power BI, reunindo de forma centralizada os indicadores de segurança viária, a comparação dos indicadores estaduais com a média nacional, a análise da relação entre o crescimento da frota de veículos pesados e os sinistros fatais e o mapeamento dos pontos de parada e descanso, acompanhados de relatório final, apresentação e vídeo demonstrativo.
+#### 📅 Sprint(s) Relacionadas
+|Sprint|            O que foi entregue                                                                                                                                                                                                                       |
+|----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|3   | Consolidação final do dashboard interativo no Power BI, com comparação dos indicadores estaduais em relação à média nacional, análise da relação entre o crescimento da frota de veículos pesados e sinistros fatais, e mapeamento dos pontos de descanso. |
                                                           
 
 ---
