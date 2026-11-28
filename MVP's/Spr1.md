@@ -38,20 +38,6 @@ Desenvolver um dashboard interativo com dados agregados de segurança viária, f
 
 ---
 
-## 📊 Critérios de Aceitação
--   
--   
-- 
-
----
-
-## 📈 Métricas de Avaliação
-| Backlog de Produto | Backlog de Sprint | Alocação de Tarefas | Documentação no GitHub | Apresentação (Review) | Conformidade Técnica | Total |
-|--------------------|------------------|----------------------|-------------------------|------------------------|-----------------------|-------|
-|                   |                 |                      |                         |                        |                       |       |
-|                   |                 |                      |                         |                        |                       |       |  
-
----
 
 ## 🚀 Próximos Passos
 - Melhorias planejadas após feedback  
