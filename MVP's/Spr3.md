@@ -53,13 +53,6 @@ Desenvolver um dashboard interativo com dados agregados de segurança viária, f
 
 ---
 
-## 🚀 Próximos Passos
-- Melhorias planejadas após feedback  
-- Ajustes de usabilidade  
-- Expansão de funcionalidades para próximo incremento  
-
----
-
 ## 📂 Anexos / Evidências
 - [Código do Colab]()
 - [Apresentação Sprint 3](https://canva.link/96n6zsbk56ynvfu)
