@@ -44,7 +44,7 @@ Versão final do dashboard interativo publicado no Power BI, reunindo de forma c
 ---
 
 ## 📂 Anexos / Evidências
-- [Código do Colab]()
+- [Código do Colab](https://colab.research.google.com/drive/1M-o7m5lNBDz3BIR4afQslXBaWMg17qoA#scrollTo=7abcxGdCG5vN)
 - [Apresentação Sprint 3](https://canva.link/96n6zsbk56ynvfu)
 - [Dashboard Power BI](https://app.powerbi.com/view?r=eyJrIjoiNDZhZjhkNzMtMjQ0NC00YWIyLWJlMTYtYWQ4MGI3Mzk5ZjljIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9)
 - [Relatório Sprint 3](https://docs.google.com/document/d/1F1sOGeh-ildesqnRO3HD10PmAp9O2gXlRzrjGzWjOjw/edit?usp=sharing)
